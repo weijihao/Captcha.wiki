@@ -5,12 +5,17 @@ Welcome to the Captcha wiki!
 
 server {
     listen 80;
+
     server_name demo.com;
+
     root    /www/htdocs/Captcha/demo/;
+
     index   index.php;
 
     error_log /usr/local/etc/nginx/logs/demo.error.log;
+
     access_log /usr/local/etc/nginx/logs/demo.access.log;
+
     location /
 {
     try_files $uri $uri/ /index.php?$args;
