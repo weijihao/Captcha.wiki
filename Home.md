@@ -18,7 +18,9 @@ server {
 
     location /
 {
+
     try_files $uri $uri/ /index.php?$args;
+
 }
 
     include /usr/local/etc/nginx/conf.d/php;
